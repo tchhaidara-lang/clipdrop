@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: '/clipdrop/', 
   server: {
     proxy: {
       '/api': 'http://localhost:8787',
